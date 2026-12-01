@@ -103,3 +103,5 @@
 "OLEM-OSD-BJK", "07-12-2026", "05.02wib", "0ffcdeb1518736e7"
 
 "OLEM-OSD-BJL", "17-12-2026", "21.18wib", "42b9b1cbddfe9b7a"
+
+"OLEM-OKL-DBS", "02-12-2026", "02.59wib", "23b3e1f7ea01d8f1"
