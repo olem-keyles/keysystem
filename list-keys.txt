@@ -94,7 +94,7 @@
 
 "OLEM-BOU-28K", "30-11-2026", "03.13wib", "23b3e1f7ea01d8f1"
 
-"OLEM-SGJ-DNK", "03-12-2026", "04.14wib", "40dcefa 15ae97e5d"
+"OLEM-SGJ-DNK", "03-12-2026", "04.14wib", "40dcefa15ae97e5d"
 
 "OLEM-SGJ-DKK", "03-12-2026", "05.02wib", "4c6c8558dbf9cacd"
 
