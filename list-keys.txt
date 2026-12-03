@@ -60,7 +60,7 @@
 
 "OLEM-PSJ-KAP", "27-11-2026", "07.04wib", "386eec684e2b428c"
 
-"OLEM-PKR-KAP", 20-11-2026", "07.39wib", "1b256c309cdeccf7"
+"OLEM-PKR-KAP", "04-12-2026", "02.51wib", "23b3e1f7ea01d8f1"
 
 "OLEM-PKR-KAL", 22-11-2026", "22.04wib", "00035274077436db"
 
