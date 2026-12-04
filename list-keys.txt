@@ -34,7 +34,7 @@
 
 "OLEM-DUJ-KOL", "05-12-2026", "16.22", "48d9767f78a258ed"
 
-"OLEM-AWP-AJP", "02-12-2026", "03.27wib", "abe0cb2b347b75c7"
+"OLEM-AWP-AJP", "06-12-2026", "23.26wib", "1d22a5c09fcba0a1"
 
 "OLEM-BS2-DIS", "21-11-2026", "20.03.46wib", "793bc5c55ff6957d"
 
