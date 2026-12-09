@@ -80,7 +80,7 @@
 
 "OLEM-TAU-KO1", "03-12-2026", "04.10wib", "23b3e1f7ea01d8f1"
 
-"OLEM-JOK-KAI", "09-12-2026", "15.33wib", "babd92a880d35bcd"
+"OLEM-JOK-KAI", "13-12-2026", "00.13wib", "babd92a880d35bcd"
 
 "Free-91s28bs91", "26-11-2026", "23.11wib", "b828997743634e06"
 
